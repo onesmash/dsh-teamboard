@@ -1,0 +1,5 @@
+node_modules/
+.DS_Store
+tests/preview*.html
+tests/smoke-r9.jsonl
+tests/*.last-run.txt
