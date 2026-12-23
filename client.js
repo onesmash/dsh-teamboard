@@ -244,6 +244,8 @@ window.__ModuleLoader__.load({
 
     const CSS = `
 .tt-page{height:100%;display:flex;flex-direction:column;min-height:0;overflow-y:auto;overflow-x:hidden;scrollbar-gutter:stable;background:var(--dsw-alias-bg-base);color:var(--dsw-alias-label-primary);font-size:13px;line-height:1.55;}
+[data-conversation-scroll]:has(.tt-page){position:relative;overflow:hidden;}
+[data-conversation-scroll] .tt-page{position:absolute;inset:0;height:auto;overscroll-behavior:contain;}
 .tt-page *{box-sizing:border-box;}
 .tt-scroll{flex:1 0 auto;min-height:0;overflow:visible;}
 .tt-inner{max-width:1120px;margin:0 auto;padding:20px 28px calc(48px + var(--dsh-composer-height,0px));}
